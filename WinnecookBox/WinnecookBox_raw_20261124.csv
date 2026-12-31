@@ -1,0 +1,76 @@
+Species,Scientific Name,UTC Date,Local Date,Local Time,Score,Count,Group
+Barred Owl,Strix varia,2026-11-25T04:03:15.750000Z,24-Nov-2026,23:03:15,0.9214,1,bird
+Barred Owl,Strix varia,2026-11-25T04:02:05.750000Z,24-Nov-2026,23:02:05,0.7698,1,bird
+Barred Owl,Strix varia,2026-11-25T04:01:32Z,24-Nov-2026,23:01:32,0.9601,1,bird
+Canada Goose,Branta canadensis,2026-11-25T02:33:29.500000Z,24-Nov-2026,21:33:29,0.5073,1,bird
+Canada Goose,Branta canadensis,2026-11-25T00:23:52Z,24-Nov-2026,19:23:52,0.89,1,bird
+Canada Goose,Branta canadensis,2026-11-25T00:23:22Z,24-Nov-2026,19:23:22,0.8894,2,bird
+White-breasted Nuthatch,Sitta carolinensis,2026-11-24T20:45:14.500000Z,24-Nov-2026,15:45:14,0.8027,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-11-24T20:44:34.500000Z,24-Nov-2026,15:44:34,0.8163,2,bird
+Black-capped Chickadee,Poecile atricapillus,2026-11-24T20:38:05.750000Z,24-Nov-2026,15:38:05,0.8847,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-11-24T20:28:14.500000Z,24-Nov-2026,15:28:14,0.8628,1,bird
+Tufted Titmouse,Baeolophus bicolor,2026-11-24T20:24:08.250000Z,24-Nov-2026,15:24:08,0.9309,1,bird
+Mallard,Anas platyrhynchos,2026-11-24T20:18:39.500000Z,24-Nov-2026,15:18:39,0.852,2,bird
+Mallard,Anas platyrhynchos,2026-11-24T20:16:40.750000Z,24-Nov-2026,15:16:40,0.9484,1,bird
+Mallard,Anas platyrhynchos,2026-11-24T20:16:03.250000Z,24-Nov-2026,15:16:03,0.8883,2,bird
+Mallard,Anas platyrhynchos,2026-11-24T20:14:54.500000Z,24-Nov-2026,15:14:54,0.8429,2,bird
+Mallard,Anas platyrhynchos,2026-11-24T20:12:49.500000Z,24-Nov-2026,15:12:49,0.8607,1,bird
+Mallard,Anas platyrhynchos,2026-11-24T20:10:04.500000Z,24-Nov-2026,15:10:04,0.8887,1,bird
+Mallard,Anas platyrhynchos,2026-11-24T20:08:35.750000Z,24-Nov-2026,15:08:35,0.7818,2,bird
+Mallard,Anas platyrhynchos,2026-11-24T20:04:57Z,24-Nov-2026,15:04:57,0.9383,2,bird
+Mallard,Anas platyrhynchos,2026-11-24T20:02:47Z,24-Nov-2026,15:02:47,0.9005,3,bird
+Mallard,Anas platyrhynchos,2026-11-24T20:02:15.750000Z,24-Nov-2026,15:02:15,0.9623,1,bird
+Mallard,Anas platyrhynchos,2026-11-24T20:01:57Z,24-Nov-2026,15:01:57,0.8572,2,bird
+White-breasted Nuthatch,Sitta carolinensis,2026-11-24T19:26:10.750000Z,24-Nov-2026,14:26:10,0.9611,1,bird
+White-breasted Nuthatch,Sitta carolinensis,2026-11-24T19:25:25.750000Z,24-Nov-2026,14:25:25,0.9492,4,bird
+White-breasted Nuthatch,Sitta carolinensis,2026-11-24T19:24:17Z,24-Nov-2026,14:24:17,0.9545,2,bird
+White-breasted Nuthatch,Sitta carolinensis,2026-11-24T19:24:08.250000Z,24-Nov-2026,14:24:08,0.9195,2,bird
+Common Raven,Corvus corax,2026-11-24T16:35:38.500000Z,24-Nov-2026,11:35:38,0.7665,1,bird
+American Crow,Corvus brachyrhynchos,2026-11-24T15:17:33.500000Z,24-Nov-2026,10:17:33,0.9076,1,bird
+American Crow,Corvus brachyrhynchos,2026-11-24T15:16:43.500000Z,24-Nov-2026,10:16:43,0.9481,1,bird
+American Crow,Corvus brachyrhynchos,2026-11-24T15:10:54.750000Z,24-Nov-2026,10:10:54,0.9354,1,bird
+American Crow,Corvus brachyrhynchos,2026-11-24T15:09:54.750000Z,24-Nov-2026,10:09:54,0.9431,1,bird
+American Crow,Corvus brachyrhynchos,2026-11-24T15:09:32.250000Z,24-Nov-2026,10:09:32,0.9366,1,bird
+American Crow,Corvus brachyrhynchos,2026-11-24T15:08:44.750000Z,24-Nov-2026,10:08:44,0.9366,2,bird
+American Crow,Corvus brachyrhynchos,2026-11-24T15:07:39.750000Z,24-Nov-2026,10:07:39,0.9709,1,bird
+Hairy Woodpecker,Dryobates villosus,2026-11-24T13:04:02.250000Z,24-Nov-2026,08:04:02,0.9656,4,bird
+Hairy Woodpecker,Dryobates villosus,2026-11-24T13:02:59.750000Z,24-Nov-2026,08:02:59,0.9547,1,bird
+White-breasted Nuthatch,Sitta carolinensis,2026-11-24T12:32:07.250000Z,24-Nov-2026,07:32:07,0.8032,3,bird
+European Starling,Sturnus vulgaris,2026-11-24T12:31:08.500000Z,24-Nov-2026,07:31:08,0.928,2,bird
+White-breasted Nuthatch,Sitta carolinensis,2026-11-24T12:30:47.250000Z,24-Nov-2026,07:30:47,0.8578,1,bird
+White-breasted Nuthatch,Sitta carolinensis,2026-11-24T12:28:13.500000Z,24-Nov-2026,07:28:13,0.8788,1,bird
+European Starling,Sturnus vulgaris,2026-11-24T12:26:46Z,24-Nov-2026,07:26:46,0.8846,1,bird
+European Starling,Sturnus vulgaris,2026-11-24T12:26:01Z,24-Nov-2026,07:26:01,0.8822,1,bird
+European Starling,Sturnus vulgaris,2026-11-24T12:25:14.750000Z,24-Nov-2026,07:25:14,0.8565,1,bird
+White-breasted Nuthatch,Sitta carolinensis,2026-11-24T12:24:22.250000Z,24-Nov-2026,07:24:22,0.9469,1,bird
+Cedar Waxwing,Bombycilla cedrorum,2026-11-24T12:15:36Z,24-Nov-2026,07:15:36,0.7486,1,bird
+Hairy Woodpecker,Dryobates villosus,2026-11-24T12:13:16Z,24-Nov-2026,07:13:16,0.9479,2,bird
+Tufted Titmouse,Baeolophus bicolor,2026-11-24T12:10:53.500000Z,24-Nov-2026,07:10:53,0.9422,2,bird
+Black-capped Chickadee,Poecile atricapillus,2026-11-24T12:10:27.250000Z,24-Nov-2026,07:10:27,0.951,2,bird
+Black-capped Chickadee,Poecile atricapillus,2026-11-24T12:09:53.500000Z,24-Nov-2026,07:09:53,0.9528,5,bird
+Black-capped Chickadee,Poecile atricapillus,2026-11-24T12:08:48.500000Z,24-Nov-2026,07:08:48,0.9817,3,bird
+Black-capped Chickadee,Poecile atricapillus,2026-11-24T12:08:14.750000Z,24-Nov-2026,07:08:14,0.9483,4,bird
+Black-capped Chickadee,Poecile atricapillus,2026-11-24T12:08:09.750000Z,24-Nov-2026,07:08:09,0.9396,2,bird
+Tufted Titmouse,Baeolophus bicolor,2026-11-24T12:07:48.500000Z,24-Nov-2026,07:07:48,0.9059,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-11-24T12:07:37.250000Z,24-Nov-2026,07:07:37,0.8432,1,bird
+Tufted Titmouse,Baeolophus bicolor,2026-11-24T12:07:28.500000Z,24-Nov-2026,07:07:28,0.9327,2,bird
+Tufted Titmouse,Baeolophus bicolor,2026-11-24T12:07:09.750000Z,24-Nov-2026,07:07:09,0.8971,2,bird
+Black-capped Chickadee,Poecile atricapillus,2026-11-24T12:06:23.500000Z,24-Nov-2026,07:06:23,0.9525,3,bird
+Northern Cardinal,Cardinalis cardinalis,2026-11-24T12:05:57.250000Z,24-Nov-2026,07:05:57,0.901,1,bird
+Northern Cardinal,Cardinalis cardinalis,2026-11-24T12:04:49.750000Z,24-Nov-2026,07:04:49,0.9363,1,bird
+Northern Cardinal,Cardinalis cardinalis,2026-11-24T12:04:32.250000Z,24-Nov-2026,07:04:32,0.963,1,bird
+Tufted Titmouse,Baeolophus bicolor,2026-11-24T12:04:17.250000Z,24-Nov-2026,07:04:17,0.8433,1,bird
+Northern Cardinal,Cardinalis cardinalis,2026-11-24T12:04:08.500000Z,24-Nov-2026,07:04:08,0.5096,1,bird
+Tufted Titmouse,Baeolophus bicolor,2026-11-24T12:04:04.750000Z,24-Nov-2026,07:04:04,0.8597,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-11-24T12:03:57.250000Z,24-Nov-2026,07:03:57,0.9146,3,bird
+Tufted Titmouse,Baeolophus bicolor,2026-11-24T12:03:33.500000Z,24-Nov-2026,07:03:33,0.8673,2,bird
+Northern Cardinal,Cardinalis cardinalis,2026-11-24T12:03:19.750000Z,24-Nov-2026,07:03:19,0.9147,3,bird
+Northern Cardinal,Cardinalis cardinalis,2026-11-24T12:03:07.250000Z,24-Nov-2026,07:03:07,0.9189,2,bird
+Tufted Titmouse,Baeolophus bicolor,2026-11-24T12:02:54.750000Z,24-Nov-2026,07:02:54,0.8725,3,bird
+Eastern Bluebird,Sialia sialis,2026-11-24T11:59:44.750000Z,24-Nov-2026,06:59:44,0.8669,2,bird
+Eastern Bluebird,Sialia sialis,2026-11-24T11:59:18.500000Z,24-Nov-2026,06:59:18,0.9476,3,bird
+Black-capped Chickadee,Poecile atricapillus,2026-11-24T11:58:36Z,24-Nov-2026,06:58:36,0.9329,1,bird
+American Crow,Corvus brachyrhynchos,2026-11-24T11:54:43.500000Z,24-Nov-2026,06:54:43,0.8176,1,bird
+Common Raven,Corvus corax,2026-11-24T11:52:13.500000Z,24-Nov-2026,06:52:13,0.8736,3,bird
+Common Raven,Corvus corax,2026-11-24T08:27:37.250000Z,24-Nov-2026,03:27:37,0.6149,1,bird
+Common Raven,Corvus corax,2026-11-24T07:41:24.750000Z,24-Nov-2026,02:41:24,0.625,1,bird

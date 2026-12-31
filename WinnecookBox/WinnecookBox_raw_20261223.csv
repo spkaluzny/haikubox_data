@@ -1,0 +1,50 @@
+Species,Scientific Name,UTC Date,Local Date,Local Time,Score,Count,Group
+Tufted Titmouse,Baeolophus bicolor,2026-12-23T19:37:30.500000Z,23-Dec-2026,14:37:30,0.9182,4,bird
+Tufted Titmouse,Baeolophus bicolor,2026-12-23T19:32:45.500000Z,23-Dec-2026,14:32:45,0.8622,2,bird
+Wild Turkey,Meleagris gallopavo,2026-12-23T19:06:51.750000Z,23-Dec-2026,14:06:51,0.9004,1,bird
+Mallard,Anas platyrhynchos,2026-12-23T18:35:43Z,23-Dec-2026,13:35:43,0.8469,1,bird
+Mallard,Anas platyrhynchos,2026-12-23T18:29:49.250000Z,23-Dec-2026,13:29:49,0.9297,2,bird
+Mallard,Anas platyrhynchos,2026-12-23T18:28:53Z,23-Dec-2026,13:28:53,0.8987,3,bird
+Wild Turkey,Meleagris gallopavo,2026-12-23T18:21:40.500000Z,23-Dec-2026,13:21:40,0.8331,1,bird
+Northern Saw-whet Owl,Aegolius acadicus,2026-12-23T18:12:55.500000Z,23-Dec-2026,13:12:55,0.8879,3,bird
+Wild Turkey,Meleagris gallopavo,2026-12-23T17:44:56.750000Z,23-Dec-2026,12:44:56,0.7611,1,bird
+Blue Jay,Cyanocitta cristata,2026-12-23T17:43:49.250000Z,23-Dec-2026,12:43:49,0.6283,1,bird
+Blue Jay,Cyanocitta cristata,2026-12-23T17:42:50.500000Z,23-Dec-2026,12:42:50,0.7896,1,bird
+Blue Jay,Cyanocitta cristata,2026-12-23T16:38:13Z,23-Dec-2026,11:38:13,0.8998,1,bird
+Blue Jay,Cyanocitta cristata,2026-12-23T16:35:55.500000Z,23-Dec-2026,11:35:55,0.9727,4,bird
+Blue Jay,Cyanocitta cristata,2026-12-23T16:35:24.250000Z,23-Dec-2026,11:35:24,0.943,2,bird
+White-breasted Nuthatch,Sitta carolinensis,2026-12-23T16:24:50.500000Z,23-Dec-2026,11:24:50,0.9582,1,bird
+White-breasted Nuthatch,Sitta carolinensis,2026-12-23T16:23:06.750000Z,23-Dec-2026,11:23:06,0.9457,1,bird
+Blue Jay,Cyanocitta cristata,2026-12-23T16:11:30.500000Z,23-Dec-2026,11:11:30,0.8845,1,bird
+Blue Jay,Cyanocitta cristata,2026-12-23T16:10:30.500000Z,23-Dec-2026,11:10:30,0.9349,2,bird
+Blue Jay,Cyanocitta cristata,2026-12-23T16:10:26.750000Z,23-Dec-2026,11:10:26,0.8477,3,bird
+Blue Jay,Cyanocitta cristata,2026-12-23T16:09:54.250000Z,23-Dec-2026,11:09:54,0.8234,3,bird
+Blue Jay,Cyanocitta cristata,2026-12-23T16:09:24.250000Z,23-Dec-2026,11:09:24,0.5667,1,bird
+White-breasted Nuthatch,Sitta carolinensis,2026-12-23T16:08:50.500000Z,23-Dec-2026,11:08:50,0.6114,1,bird
+Wild Turkey,Meleagris gallopavo,2026-12-23T14:57:20.500000Z,23-Dec-2026,09:57:20,0.8884,1,bird
+Common Raven,Corvus corax,2026-12-23T14:57:13Z,23-Dec-2026,09:57:13,0.5649,1,bird
+American Tree Sparrow,Spizelloides arborea,2026-12-23T14:37:31.750000Z,23-Dec-2026,09:37:31,0.9211,3,bird
+Common Raven,Corvus corax,2026-12-23T14:31:53Z,23-Dec-2026,09:31:53,0.8226,1,bird
+Blue Jay,Cyanocitta cristata,2026-12-23T14:25:49.250000Z,23-Dec-2026,09:25:49,0.5474,1,bird
+Blue Jay,Cyanocitta cristata,2026-12-23T14:15:35.500000Z,23-Dec-2026,09:15:35,0.655,1,bird
+Common Raven,Corvus corax,2026-12-23T13:42:51.750000Z,23-Dec-2026,08:42:51,0.833,2,bird
+Blue Jay,Cyanocitta cristata,2026-12-23T13:40:09.250000Z,23-Dec-2026,08:40:09,0.7026,3,bird
+Blue Jay,Cyanocitta cristata,2026-12-23T13:39:41.750000Z,23-Dec-2026,08:39:41,0.8017,2,bird
+Blue Jay,Cyanocitta cristata,2026-12-23T13:39:19.250000Z,23-Dec-2026,08:39:19,0.8948,2,bird
+Blue Jay,Cyanocitta cristata,2026-12-23T13:38:55.500000Z,23-Dec-2026,08:38:55,0.8428,3,bird
+Blue Jay,Cyanocitta cristata,2026-12-23T13:37:06.750000Z,23-Dec-2026,08:37:06,0.868,2,bird
+Blue Jay,Cyanocitta cristata,2026-12-23T13:36:51.750000Z,23-Dec-2026,08:36:51,0.8863,1,bird
+Blue Jay,Cyanocitta cristata,2026-12-23T13:26:00.500000Z,23-Dec-2026,08:26:00,0.8314,1,bird
+Blue Jay,Cyanocitta cristata,2026-12-23T13:25:49.250000Z,23-Dec-2026,08:25:49,0.9465,2,bird
+Blue Jay,Cyanocitta cristata,2026-12-23T13:25:25.500000Z,23-Dec-2026,08:25:25,0.9616,1,bird
+Common Raven,Corvus corax,2026-12-23T13:10:13Z,23-Dec-2026,08:10:13,0.9609,3,bird
+European Starling,Sturnus vulgaris,2026-12-23T12:45:50.500000Z,23-Dec-2026,07:45:50,0.8285,1,bird
+Cedar Waxwing,Bombycilla cedrorum,2026-12-23T12:45:46.750000Z,23-Dec-2026,07:45:46,0.8544,1,bird
+Cedar Waxwing,Bombycilla cedrorum,2026-12-23T12:34:43Z,23-Dec-2026,07:34:43,0.8818,2,bird
+Tufted Titmouse,Baeolophus bicolor,2026-12-23T12:22:03Z,23-Dec-2026,07:22:03,0.9707,2,bird
+Tufted Titmouse,Baeolophus bicolor,2026-12-23T12:21:50.500000Z,23-Dec-2026,07:21:50,0.896,2,bird
+Tufted Titmouse,Baeolophus bicolor,2026-12-23T12:20:50.500000Z,23-Dec-2026,07:20:50,0.9473,3,bird
+Tufted Titmouse,Baeolophus bicolor,2026-12-23T12:14:41.750000Z,23-Dec-2026,07:14:41,0.83,2,bird
+Tufted Titmouse,Baeolophus bicolor,2026-12-23T12:13:45.500000Z,23-Dec-2026,07:13:45,0.9636,4,bird
+Common Raven,Corvus corax,2026-12-23T11:59:33Z,23-Dec-2026,06:59:33,0.7822,1,bird
+Northern Saw-whet Owl,Aegolius acadicus,2026-12-23T08:54:24.250000Z,23-Dec-2026,03:54:24,0.8321,1,bird

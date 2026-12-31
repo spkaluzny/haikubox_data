@@ -1,0 +1,677 @@
+Species,Scientific Name,UTC Date,Local Date,Local Time,Score,Count,Group
+Common Nighthawk,Chordeiles minor,2026-10-04T05:23:56.500000Z,03-Oct-2026,22:23:56,0.607,1,bird
+Great Horned Owl,Bubo virginianus,2026-10-04T02:29:42.500000Z,03-Oct-2026,19:29:42,0.5218,1,bird
+Chestnut-backed Chickadee,Poecile rufescens,2026-10-04T01:47:33.750000Z,03-Oct-2026,18:47:33,0.5338,1,bird
+Northern Flicker,Colaptes auratus,2026-10-04T01:41:42.500000Z,03-Oct-2026,18:41:42,0.8889,2,bird
+Northern Flicker,Colaptes auratus,2026-10-04T01:38:21.250000Z,03-Oct-2026,18:38:21,0.6356,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-04T01:27:13.750000Z,03-Oct-2026,18:27:13,0.9367,3,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-04T01:27:06.250000Z,03-Oct-2026,18:27:06,0.8971,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-04T01:26:27.500000Z,03-Oct-2026,18:26:27,0.959,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-04T01:26:03.750000Z,03-Oct-2026,18:26:03,0.5454,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-04T01:25:02.500000Z,03-Oct-2026,18:25:02,0.8938,1,bird
+House Finch,Haemorhous mexicanus,2026-10-04T01:22:35Z,03-Oct-2026,18:22:35,0.8567,1,bird
+Cedar Waxwing,Bombycilla cedrorum,2026-10-04T01:17:02.500000Z,03-Oct-2026,18:17:02,0.9599,1,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-04T01:16:43.750000Z,03-Oct-2026,18:16:43,0.8235,1,bird
+Cedar Waxwing,Bombycilla cedrorum,2026-10-04T01:16:17.500000Z,03-Oct-2026,18:16:17,0.9343,3,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-04T01:15:57.500000Z,03-Oct-2026,18:15:57,0.9049,4,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-04T01:15:15Z,03-Oct-2026,18:15:15,0.9006,3,bird
+House Finch,Haemorhous mexicanus,2026-10-04T01:13:36.250000Z,03-Oct-2026,18:13:36,0.5632,1,bird
+Cedar Waxwing,Bombycilla cedrorum,2026-10-04T01:12:55Z,03-Oct-2026,18:12:55,0.9123,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-04T01:12:13.750000Z,03-Oct-2026,18:12:13,0.9838,4,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-04T01:11:45Z,03-Oct-2026,18:11:45,0.962,4,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-04T01:11:35Z,03-Oct-2026,18:11:35,0.9589,1,bird
+Steller's Jay,Cyanocitta stelleri,2026-10-04T01:09:38.750000Z,03-Oct-2026,18:09:38,0.9222,1,bird
+Steller's Jay,Cyanocitta stelleri,2026-10-04T01:08:51.250000Z,03-Oct-2026,18:08:51,0.9003,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-04T01:07:12.500000Z,03-Oct-2026,18:07:12,0.9467,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-04T01:06:48.750000Z,03-Oct-2026,18:06:48,0.8751,2,bird
+American Crow,Corvus brachyrhynchos,2026-10-04T01:06:38.750000Z,03-Oct-2026,18:06:38,0.7295,2,bird
+American Crow,Corvus brachyrhynchos,2026-10-04T01:05:50Z,03-Oct-2026,18:05:50,0.9347,2,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-04T01:05:23.750000Z,03-Oct-2026,18:05:23,0.9494,4,bird
+Common Raven,Corvus corax,2026-10-04T01:05:20Z,03-Oct-2026,18:05:20,0.5989,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-04T01:02:45Z,03-Oct-2026,18:02:45,0.9532,4,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-04T01:02:37.500000Z,03-Oct-2026,18:02:37,0.9366,3,bird
+Northern Flicker,Colaptes auratus,2026-10-04T00:59:13.750000Z,03-Oct-2026,17:59:13,0.9232,2,bird
+Northern Flicker,Colaptes auratus,2026-10-04T00:58:51.250000Z,03-Oct-2026,17:58:51,0.9669,2,bird
+Northern Flicker,Colaptes auratus,2026-10-04T00:54:41.500000Z,03-Oct-2026,17:54:41,0.95,2,bird
+Northern Flicker,Colaptes auratus,2026-10-04T00:54:34Z,03-Oct-2026,17:54:34,0.9109,3,bird
+American Crow,Corvus brachyrhynchos,2026-10-04T00:43:20.250000Z,03-Oct-2026,17:43:20,0.8421,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-04T00:39:06.500000Z,03-Oct-2026,17:39:06,0.9606,2,bird
+American Crow,Corvus brachyrhynchos,2026-10-04T00:34:47.750000Z,03-Oct-2026,17:34:47,0.8713,1,bird
+Steller's Jay,Cyanocitta stelleri,2026-10-04T00:27:05.250000Z,03-Oct-2026,17:27:05,0.9902,3,bird
+Steller's Jay,Cyanocitta stelleri,2026-10-04T00:26:36.500000Z,03-Oct-2026,17:26:36,0.911,2,bird
+Steller's Jay,Cyanocitta stelleri,2026-10-04T00:26:07.750000Z,03-Oct-2026,17:26:07,0.9298,2,bird
+Northern Flicker,Colaptes auratus,2026-10-04T00:24:24Z,03-Oct-2026,17:24:24,0.8959,2,bird
+Northern Flicker,Colaptes auratus,2026-10-04T00:23:55.250000Z,03-Oct-2026,17:23:55,0.8661,3,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-04T00:22:30.250000Z,03-Oct-2026,17:22:30,0.9665,1,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-04T00:18:52.750000Z,03-Oct-2026,17:18:52,0.9368,1,bird
+Cedar Waxwing,Bombycilla cedrorum,2026-10-04T00:16:32.750000Z,03-Oct-2026,17:16:32,0.9336,3,bird
+Cedar Waxwing,Bombycilla cedrorum,2026-10-04T00:16:05.250000Z,03-Oct-2026,17:16:05,0.9293,1,bird
+Bushtit,Psaltriparus minimus,2026-10-04T00:15:11.500000Z,03-Oct-2026,17:15:11,0.7677,1,bird
+Bushtit,Psaltriparus minimus,2026-10-04T00:15:06.500000Z,03-Oct-2026,17:15:06,0.7779,3,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-04T00:14:26.500000Z,03-Oct-2026,17:14:26,0.7572,1,bird
+Bushtit,Psaltriparus minimus,2026-10-04T00:14:24Z,03-Oct-2026,17:14:24,0.9273,1,bird
+Cedar Waxwing,Bombycilla cedrorum,2026-10-04T00:13:27.750000Z,03-Oct-2026,17:13:27,0.972,3,bird
+Cedar Waxwing,Bombycilla cedrorum,2026-10-04T00:12:00.250000Z,03-Oct-2026,17:12:00,0.7313,1,bird
+Bushtit,Psaltriparus minimus,2026-10-04T00:11:50.250000Z,03-Oct-2026,17:11:50,0.9079,3,bird
+Cedar Waxwing,Bombycilla cedrorum,2026-10-04T00:11:07.750000Z,03-Oct-2026,17:11:07,0.7932,1,bird
+Bushtit,Psaltriparus minimus,2026-10-04T00:11:02.750000Z,03-Oct-2026,17:11:02,0.9005,1,bird
+Bushtit,Psaltriparus minimus,2026-10-04T00:10:34Z,03-Oct-2026,17:10:34,0.7217,1,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-04T00:10:25.250000Z,03-Oct-2026,17:10:25,0.6358,1,bird
+Yellow-rumped Warbler,Setophaga coronata,2026-10-04T00:10:19Z,03-Oct-2026,17:10:19,0.8358,1,bird
+Chestnut-backed Chickadee,Poecile rufescens,2026-10-04T00:08:55.250000Z,03-Oct-2026,17:08:55,0.8779,2,bird
+Chestnut-backed Chickadee,Poecile rufescens,2026-10-04T00:08:34Z,03-Oct-2026,17:08:34,0.9394,2,bird
+Northern Flicker,Colaptes auratus,2026-10-04T00:08:20.250000Z,03-Oct-2026,17:08:20,0.9586,1,bird
+Cedar Waxwing,Bombycilla cedrorum,2026-10-04T00:07:06.500000Z,03-Oct-2026,17:07:06,0.9141,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-04T00:06:41.500000Z,03-Oct-2026,17:06:41,0.7747,1,bird
+Bushtit,Psaltriparus minimus,2026-10-04T00:06:19Z,03-Oct-2026,17:06:19,0.9314,1,bird
+Bushtit,Psaltriparus minimus,2026-10-04T00:05:12.750000Z,03-Oct-2026,17:05:12,0.839,4,bird
+Bushtit,Psaltriparus minimus,2026-10-04T00:05:07.750000Z,03-Oct-2026,17:05:07,0.7664,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-04T00:03:16.500000Z,03-Oct-2026,17:03:16,0.9125,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-04T00:02:41.500000Z,03-Oct-2026,17:02:41,0.8961,4,bird
+American Crow,Corvus brachyrhynchos,2026-10-04T00:02:30.250000Z,03-Oct-2026,17:02:30,0.8653,2,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-04T00:02:26.500000Z,03-Oct-2026,17:02:26,0.7518,1,bird
+Northern Flicker,Colaptes auratus,2026-10-04T00:02:19Z,03-Oct-2026,17:02:19,0.9145,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-04T00:02:05.250000Z,03-Oct-2026,17:02:05,0.9015,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-04T00:01:59Z,03-Oct-2026,17:01:59,0.9395,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-04T00:01:22.750000Z,03-Oct-2026,17:01:22,0.8606,1,bird
+Bushtit,Psaltriparus minimus,2026-10-04T00:01:05.250000Z,03-Oct-2026,17:01:05,0.93,2,bird
+Bushtit,Psaltriparus minimus,2026-10-04T00:00:32.750000Z,03-Oct-2026,17:00:32,0.9048,4,bird
+Northern Flicker,Colaptes auratus,2026-10-04T00:00:12.750000Z,03-Oct-2026,17:00:12,0.8857,1,bird
+Anna's Hummingbird,Calypte anna,2026-10-03T23:59:59Z,03-Oct-2026,16:59:59,0.9345,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T23:59:37.750000Z,03-Oct-2026,16:59:37,0.8096,1,bird
+Bushtit,Psaltriparus minimus,2026-10-03T23:58:31.500000Z,03-Oct-2026,16:58:31,0.92,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T23:58:17.750000Z,03-Oct-2026,16:58:17,0.9392,3,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T23:57:52.750000Z,03-Oct-2026,16:57:52,0.9147,2,bird
+Bushtit,Psaltriparus minimus,2026-10-03T23:57:41.500000Z,03-Oct-2026,16:57:41,0.9123,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T23:57:36.500000Z,03-Oct-2026,16:57:36,0.9479,3,bird
+Northern Flicker,Colaptes auratus,2026-10-03T23:57:01.500000Z,03-Oct-2026,16:57:01,0.9215,3,bird
+Bushtit,Psaltriparus minimus,2026-10-03T23:55:22.750000Z,03-Oct-2026,16:55:22,0.9341,3,bird
+Bushtit,Psaltriparus minimus,2026-10-03T23:54:35.250000Z,03-Oct-2026,16:54:35,0.9098,3,bird
+Anna's Hummingbird,Calypte anna,2026-10-03T23:54:04Z,03-Oct-2026,16:54:04,0.9541,1,bird
+Common Raven,Corvus corax,2026-10-03T23:51:21.500000Z,03-Oct-2026,16:51:21,0.7443,1,bird
+Bushtit,Psaltriparus minimus,2026-10-03T23:50:56.500000Z,03-Oct-2026,16:50:56,0.8997,3,bird
+Northern Flicker,Colaptes auratus,2026-10-03T23:49:31.500000Z,03-Oct-2026,16:49:31,0.9217,1,bird
+Bushtit,Psaltriparus minimus,2026-10-03T23:48:30.250000Z,03-Oct-2026,16:48:30,0.8939,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T23:45:24Z,03-Oct-2026,16:45:24,0.841,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T23:44:51.500000Z,03-Oct-2026,16:44:51,0.9271,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T23:44:35.250000Z,03-Oct-2026,16:44:35,0.7881,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T23:43:51.500000Z,03-Oct-2026,16:43:51,0.9858,1,bird
+Bushtit,Psaltriparus minimus,2026-10-03T23:39:30.250000Z,03-Oct-2026,16:39:30,0.8618,1,bird
+Bushtit,Psaltriparus minimus,2026-10-03T23:31:44Z,03-Oct-2026,16:31:44,0.906,2,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T23:31:14Z,03-Oct-2026,16:31:14,0.7037,1,bird
+Bushtit,Psaltriparus minimus,2026-10-03T23:29:41.500000Z,03-Oct-2026,16:29:41,0.8214,2,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T23:29:12.750000Z,03-Oct-2026,16:29:12,0.9695,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T23:28:50.250000Z,03-Oct-2026,16:28:50,0.8995,2,bird
+Cedar Waxwing,Bombycilla cedrorum,2026-10-03T23:28:45.250000Z,03-Oct-2026,16:28:45,0.8149,1,bird
+Bushtit,Psaltriparus minimus,2026-10-03T23:28:41.500000Z,03-Oct-2026,16:28:41,0.8892,1,bird
+Bushtit,Psaltriparus minimus,2026-10-03T23:28:19Z,03-Oct-2026,16:28:19,0.8964,4,bird
+Bushtit,Psaltriparus minimus,2026-10-03T23:28:00.250000Z,03-Oct-2026,16:28:00,0.8947,3,bird
+Bushtit,Psaltriparus minimus,2026-10-03T23:27:29Z,03-Oct-2026,16:27:29,0.928,4,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T23:27:24Z,03-Oct-2026,16:27:24,0.798,1,bird
+Cedar Waxwing,Bombycilla cedrorum,2026-10-03T23:27:14Z,03-Oct-2026,16:27:14,0.8937,1,bird
+Bushtit,Psaltriparus minimus,2026-10-03T23:26:19Z,03-Oct-2026,16:26:19,0.9642,4,bird
+House Finch,Haemorhous mexicanus,2026-10-03T23:24:31.500000Z,03-Oct-2026,16:24:31,0.9104,1,bird
+Bushtit,Psaltriparus minimus,2026-10-03T23:24:24Z,03-Oct-2026,16:24:24,0.9263,2,bird
+Bushtit,Psaltriparus minimus,2026-10-03T23:23:49Z,03-Oct-2026,16:23:49,0.913,2,bird
+Bushtit,Psaltriparus minimus,2026-10-03T23:23:25.250000Z,03-Oct-2026,16:23:25,0.9106,2,bird
+Bushtit,Psaltriparus minimus,2026-10-03T23:23:07.750000Z,03-Oct-2026,16:23:07,0.8854,2,bird
+Chestnut-backed Chickadee,Poecile rufescens,2026-10-03T23:22:56.500000Z,03-Oct-2026,16:22:56,0.6407,1,bird
+Bushtit,Psaltriparus minimus,2026-10-03T23:22:04Z,03-Oct-2026,16:22:04,0.9395,4,bird
+Bushtit,Psaltriparus minimus,2026-10-03T23:21:14Z,03-Oct-2026,16:21:14,0.8866,1,bird
+Bushtit,Psaltriparus minimus,2026-10-03T23:20:56.500000Z,03-Oct-2026,16:20:56,0.9046,4,bird
+Bushtit,Psaltriparus minimus,2026-10-03T23:20:29Z,03-Oct-2026,16:20:29,0.9367,3,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-03T23:20:16.500000Z,03-Oct-2026,16:20:16,0.9758,1,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-03T23:19:57.750000Z,03-Oct-2026,16:19:57,0.9352,1,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-03T23:18:51.500000Z,03-Oct-2026,16:18:51,0.9575,2,bird
+Red-breasted Nuthatch,Sitta canadensis,2026-10-03T23:14:35.250000Z,03-Oct-2026,16:14:35,0.9829,4,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T23:10:54Z,03-Oct-2026,16:10:54,0.8189,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T23:09:42.750000Z,03-Oct-2026,16:09:42,0.5972,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T23:08:20.250000Z,03-Oct-2026,16:08:20,0.71,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T23:07:37.750000Z,03-Oct-2026,16:07:37,0.9476,3,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T23:07:36.500000Z,03-Oct-2026,16:07:36,0.8505,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T23:05:32.750000Z,03-Oct-2026,16:05:32,0.9342,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T23:04:47.750000Z,03-Oct-2026,16:04:47,0.9009,2,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T23:04:07.750000Z,03-Oct-2026,16:04:07,0.9511,2,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T23:02:52.750000Z,03-Oct-2026,16:02:52,0.7839,1,bird
+Cedar Waxwing,Bombycilla cedrorum,2026-10-03T23:00:41.500000Z,03-Oct-2026,16:00:41,0.8057,1,bird
+Yellow-rumped Warbler,Setophaga coronata,2026-10-03T23:00:29Z,03-Oct-2026,16:00:29,0.9422,2,bird
+Steller's Jay,Cyanocitta stelleri,2026-10-03T22:59:46.500000Z,03-Oct-2026,15:59:46,0.9408,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T22:57:25.250000Z,03-Oct-2026,15:57:25,0.8992,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T22:55:15.250000Z,03-Oct-2026,15:55:15,0.9663,3,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T22:54:14Z,03-Oct-2026,15:54:14,0.822,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T22:54:07.750000Z,03-Oct-2026,15:54:07,0.9112,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T22:53:14Z,03-Oct-2026,15:53:14,0.885,1,bird
+Yellow-rumped Warbler,Setophaga coronata,2026-10-03T22:52:50.250000Z,03-Oct-2026,15:52:50,0.5534,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T22:52:45.250000Z,03-Oct-2026,15:52:45,0.9757,2,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T22:52:32.750000Z,03-Oct-2026,15:52:32,0.9797,5,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T22:52:05.250000Z,03-Oct-2026,15:52:05,0.8814,1,bird
+Golden-crowned Kinglet,Regulus satrapa,2026-10-03T22:49:31.500000Z,03-Oct-2026,15:49:31,0.8082,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T22:49:29Z,03-Oct-2026,15:49:29,0.7713,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T22:48:56.500000Z,03-Oct-2026,15:48:56,0.9218,1,bird
+Cedar Waxwing,Bombycilla cedrorum,2026-10-03T22:47:06.500000Z,03-Oct-2026,15:47:06,0.9655,2,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T22:47:05.250000Z,03-Oct-2026,15:47:05,0.6416,1,bird
+Steller's Jay,Cyanocitta stelleri,2026-10-03T22:44:49Z,03-Oct-2026,15:44:49,0.9709,2,bird
+Chestnut-backed Chickadee,Poecile rufescens,2026-10-03T22:39:47.750000Z,03-Oct-2026,15:39:47,0.7514,2,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T22:37:54Z,03-Oct-2026,15:37:54,0.6731,2,bird
+Cedar Waxwing,Bombycilla cedrorum,2026-10-03T22:37:50.250000Z,03-Oct-2026,15:37:50,0.9096,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T22:36:57.750000Z,03-Oct-2026,15:36:57,0.8699,2,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T22:36:31.500000Z,03-Oct-2026,15:36:31,0.8149,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T22:31:54Z,03-Oct-2026,15:31:54,0.7643,1,bird
+Anna's Hummingbird,Calypte anna,2026-10-03T22:30:49Z,03-Oct-2026,15:30:49,0.9194,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T22:30:15.250000Z,03-Oct-2026,15:30:15,0.897,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T22:29:52.750000Z,03-Oct-2026,15:29:52,0.8979,4,bird
+Northern Flicker,Colaptes auratus,2026-10-03T22:29:14Z,03-Oct-2026,15:29:14,0.9011,5,bird
+Northern Flicker,Colaptes auratus,2026-10-03T22:28:19Z,03-Oct-2026,15:28:19,0.9311,3,bird
+Northern Flicker,Colaptes auratus,2026-10-03T22:28:01.500000Z,03-Oct-2026,15:28:01,0.891,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T22:26:59Z,03-Oct-2026,15:26:59,0.8992,1,bird
+Steller's Jay,Cyanocitta stelleri,2026-10-03T22:26:35.250000Z,03-Oct-2026,15:26:35,0.994,2,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T22:24:19Z,03-Oct-2026,15:24:19,0.8814,1,bird
+Anna's Hummingbird,Calypte anna,2026-10-03T22:23:41.500000Z,03-Oct-2026,15:23:41,0.9544,4,bird
+Anna's Hummingbird,Calypte anna,2026-10-03T22:23:37.750000Z,03-Oct-2026,15:23:37,0.9134,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T22:21:32.750000Z,03-Oct-2026,15:21:32,0.9388,3,bird
+Northern Flicker,Colaptes auratus,2026-10-03T22:18:31.500000Z,03-Oct-2026,15:18:31,0.9387,4,bird
+Northern Flicker,Colaptes auratus,2026-10-03T22:17:51.500000Z,03-Oct-2026,15:17:51,0.9263,5,bird
+Northern Flicker,Colaptes auratus,2026-10-03T22:17:12.750000Z,03-Oct-2026,15:17:12,0.9465,5,bird
+Northern Flicker,Colaptes auratus,2026-10-03T22:17:07.750000Z,03-Oct-2026,15:17:07,0.8849,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T22:15:27.750000Z,03-Oct-2026,15:15:27,0.8349,1,bird
+Chestnut-backed Chickadee,Poecile rufescens,2026-10-03T22:15:22.750000Z,03-Oct-2026,15:15:22,0.6435,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T22:13:41.500000Z,03-Oct-2026,15:13:41,0.5194,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T22:13:30.250000Z,03-Oct-2026,15:13:30,0.7427,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T22:12:37.750000Z,03-Oct-2026,15:12:37,0.5632,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T22:11:15.250000Z,03-Oct-2026,15:11:15,0.9367,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T22:06:56.500000Z,03-Oct-2026,15:06:56,0.8314,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T22:00:26.500000Z,03-Oct-2026,15:00:26,0.8743,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T21:59:27.750000Z,03-Oct-2026,14:59:27,0.8559,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T21:58:30.250000Z,03-Oct-2026,14:58:30,0.8948,1,bird
+Anna's Hummingbird,Calypte anna,2026-10-03T21:57:45.250000Z,03-Oct-2026,14:57:45,0.7448,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T21:56:46.500000Z,03-Oct-2026,14:56:46,0.9493,3,bird
+Northern Flicker,Colaptes auratus,2026-10-03T21:55:27.750000Z,03-Oct-2026,14:55:27,0.9345,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T21:50:41.500000Z,03-Oct-2026,14:50:41,0.9623,2,bird
+Varied Thrush,Ixoreus naevius,2026-10-03T21:49:19Z,03-Oct-2026,14:49:19,0.9091,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T21:48:59Z,03-Oct-2026,14:48:59,0.5848,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T21:43:56.500000Z,03-Oct-2026,14:43:56,0.9,4,bird
+Northern Flicker,Colaptes auratus,2026-10-03T21:43:25.250000Z,03-Oct-2026,14:43:25,0.9261,4,bird
+Northern Flicker,Colaptes auratus,2026-10-03T21:42:50.250000Z,03-Oct-2026,14:42:50,0.938,2,bird
+Yellow-rumped Warbler,Setophaga coronata,2026-10-03T21:40:55.250000Z,03-Oct-2026,14:40:55,0.5317,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T21:37:26.500000Z,03-Oct-2026,14:37:26,0.9515,3,bird
+Yellow-rumped Warbler,Setophaga coronata,2026-10-03T21:36:29Z,03-Oct-2026,14:36:29,0.8657,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T21:33:32.750000Z,03-Oct-2026,14:33:32,0.9677,2,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T21:32:29Z,03-Oct-2026,14:32:29,0.9258,2,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T21:30:25.250000Z,03-Oct-2026,14:30:25,0.7863,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T21:29:12.750000Z,03-Oct-2026,14:29:12,0.828,2,bird
+Anna's Hummingbird,Calypte anna,2026-10-03T21:27:20.250000Z,03-Oct-2026,14:27:20,0.9223,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T21:27:19Z,03-Oct-2026,14:27:19,0.917,2,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T21:26:42.750000Z,03-Oct-2026,14:26:42,0.9115,1,bird
+Red-breasted Nuthatch,Sitta canadensis,2026-10-03T21:26:36.500000Z,03-Oct-2026,14:26:36,0.9172,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T21:26:30.250000Z,03-Oct-2026,14:26:30,0.9671,1,bird
+Red-breasted Nuthatch,Sitta canadensis,2026-10-03T21:24:52.750000Z,03-Oct-2026,14:24:52,0.946,4,bird
+Red-breasted Nuthatch,Sitta canadensis,2026-10-03T21:24:37.750000Z,03-Oct-2026,14:24:37,0.8145,1,bird
+Trumpeter Swan,Cygnus buccinator,2026-10-03T21:24:04Z,03-Oct-2026,14:24:04,0.7391,1,bird
+Red-breasted Nuthatch,Sitta canadensis,2026-10-03T21:23:57.750000Z,03-Oct-2026,14:23:57,0.9177,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T21:14:29Z,03-Oct-2026,14:14:29,0.9925,3,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T21:11:36.500000Z,03-Oct-2026,14:11:36,0.8832,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T21:11:02.750000Z,03-Oct-2026,14:11:02,0.6677,1,bird
+Brown Creeper,Certhia americana,2026-10-03T21:06:06.500000Z,03-Oct-2026,14:06:06,0.5256,1,bird
+Anna's Hummingbird,Calypte anna,2026-10-03T21:05:55.250000Z,03-Oct-2026,14:05:55,0.7545,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T20:55:19Z,03-Oct-2026,13:55:19,0.805,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T20:54:50.250000Z,03-Oct-2026,13:54:50,0.9116,2,bird
+Cedar Waxwing,Bombycilla cedrorum,2026-10-03T20:54:46.500000Z,03-Oct-2026,13:54:46,0.9687,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T20:48:44Z,03-Oct-2026,13:48:44,0.8819,3,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T20:48:15.250000Z,03-Oct-2026,13:48:15,0.9378,3,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T20:47:50.250000Z,03-Oct-2026,13:47:50,0.9228,3,bird
+Northern Flicker,Colaptes auratus,2026-10-03T20:46:47.750000Z,03-Oct-2026,13:46:47,0.9281,3,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T20:43:59Z,03-Oct-2026,13:43:59,0.6639,2,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T20:43:32.750000Z,03-Oct-2026,13:43:32,0.989,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T20:41:56.500000Z,03-Oct-2026,13:41:56,0.8706,2,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T20:39:20.250000Z,03-Oct-2026,13:39:20,0.5175,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T20:38:47.750000Z,03-Oct-2026,13:38:47,0.8826,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T20:38:15.250000Z,03-Oct-2026,13:38:15,0.7273,2,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T20:38:04Z,03-Oct-2026,13:38:04,0.8589,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T20:37:17.750000Z,03-Oct-2026,13:37:17,0.5282,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T20:37:15.250000Z,03-Oct-2026,13:37:15,0.9545,2,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T20:37:07.750000Z,03-Oct-2026,13:37:07,0.9241,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T20:37:02.750000Z,03-Oct-2026,13:37:02,0.7821,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T20:36:37.750000Z,03-Oct-2026,13:36:37,0.9542,3,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T20:36:14Z,03-Oct-2026,13:36:14,0.7031,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T20:36:01.500000Z,03-Oct-2026,13:36:01,0.8461,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T20:35:47.750000Z,03-Oct-2026,13:35:47,0.9235,2,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T20:35:19Z,03-Oct-2026,13:35:19,0.9633,3,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T20:34:55.250000Z,03-Oct-2026,13:34:55,0.77,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T20:32:54Z,03-Oct-2026,13:32:54,0.7782,1,bird
+Cedar Waxwing,Bombycilla cedrorum,2026-10-03T20:32:42.750000Z,03-Oct-2026,13:32:42,0.8839,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T20:32:07.750000Z,03-Oct-2026,13:32:07,0.734,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T20:31:35.250000Z,03-Oct-2026,13:31:35,0.961,3,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T20:30:54Z,03-Oct-2026,13:30:54,0.9457,2,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T20:29:25.250000Z,03-Oct-2026,13:29:25,0.7484,2,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T20:29:12.750000Z,03-Oct-2026,13:29:12,0.7702,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T20:29:00.250000Z,03-Oct-2026,13:29:00,0.8607,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T20:28:54Z,03-Oct-2026,13:28:54,0.6879,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T20:28:25.250000Z,03-Oct-2026,13:28:25,0.6105,2,bird
+Mallard,Anas platyrhynchos,2026-10-03T20:26:51.500000Z,03-Oct-2026,13:26:51,0.9241,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T20:26:24Z,03-Oct-2026,13:26:24,0.9151,2,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T20:25:17.750000Z,03-Oct-2026,13:25:17,0.936,2,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T20:24:59Z,03-Oct-2026,13:24:59,0.8471,2,bird
+Northern Flicker,Colaptes auratus,2026-10-03T20:24:50.250000Z,03-Oct-2026,13:24:50,0.6124,1,bird
+Cedar Waxwing,Bombycilla cedrorum,2026-10-03T20:24:46.500000Z,03-Oct-2026,13:24:46,0.9241,3,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T20:14:26.500000Z,03-Oct-2026,13:14:26,0.6758,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T20:13:31.500000Z,03-Oct-2026,13:13:31,0.994,3,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T20:09:44Z,03-Oct-2026,13:09:44,0.8842,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T20:09:25.250000Z,03-Oct-2026,13:09:25,0.6125,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T20:07:47.750000Z,03-Oct-2026,13:07:47,0.941,1,bird
+Anna's Hummingbird,Calypte anna,2026-10-03T20:07:41.500000Z,03-Oct-2026,13:07:41,0.8116,2,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T20:06:35.250000Z,03-Oct-2026,13:06:35,0.7862,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T20:05:11.500000Z,03-Oct-2026,13:05:11,0.7556,3,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T20:05:06.500000Z,03-Oct-2026,13:05:06,0.9619,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T20:04:26.500000Z,03-Oct-2026,13:04:26,0.9703,4,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T20:02:26.500000Z,03-Oct-2026,13:02:26,0.9014,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T20:02:04Z,03-Oct-2026,13:02:04,0.9156,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T19:59:54Z,03-Oct-2026,12:59:54,0.9769,3,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T19:59:07.750000Z,03-Oct-2026,12:59:07,0.834,3,bird
+Northern Flicker,Colaptes auratus,2026-10-03T19:58:57.750000Z,03-Oct-2026,12:58:57,0.8953,2,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T19:58:30.250000Z,03-Oct-2026,12:58:30,0.9693,2,bird
+Northern Flicker,Colaptes auratus,2026-10-03T19:58:17.750000Z,03-Oct-2026,12:58:17,0.8537,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T19:57:49Z,03-Oct-2026,12:57:49,0.9144,2,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T19:57:36.500000Z,03-Oct-2026,12:57:36,0.8059,1,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-03T19:57:26.500000Z,03-Oct-2026,12:57:26,0.9042,2,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T19:56:42.750000Z,03-Oct-2026,12:56:42,0.9306,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T19:56:29Z,03-Oct-2026,12:56:29,0.9365,3,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T19:55:51.500000Z,03-Oct-2026,12:55:51,0.9666,4,bird
+Northern Flicker,Colaptes auratus,2026-10-03T19:44:14Z,03-Oct-2026,12:44:14,0.9179,4,bird
+Northern Flicker,Colaptes auratus,2026-10-03T19:43:59Z,03-Oct-2026,12:43:59,0.9161,4,bird
+Anna's Hummingbird,Calypte anna,2026-10-03T19:43:49Z,03-Oct-2026,12:43:49,0.9003,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T19:43:25.250000Z,03-Oct-2026,12:43:25,0.9119,5,bird
+Song Sparrow,Melospiza melodia,2026-10-03T19:42:41.500000Z,03-Oct-2026,12:42:41,0.9402,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T19:42:06.500000Z,03-Oct-2026,12:42:06,0.9647,3,bird
+Northern Flicker,Colaptes auratus,2026-10-03T19:41:27.750000Z,03-Oct-2026,12:41:27,0.9676,3,bird
+Northern Flicker,Colaptes auratus,2026-10-03T19:39:26.500000Z,03-Oct-2026,12:39:26,0.9326,3,bird
+Northern Flicker,Colaptes auratus,2026-10-03T19:38:27.750000Z,03-Oct-2026,12:38:27,0.9238,2,bird
+Northern Flicker,Colaptes auratus,2026-10-03T19:37:24Z,03-Oct-2026,12:37:24,0.8991,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T19:30:35.250000Z,03-Oct-2026,12:30:35,0.9119,1,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-03T19:30:19Z,03-Oct-2026,12:30:19,0.8757,1,bird
+Anna's Hummingbird,Calypte anna,2026-10-03T19:29:41.500000Z,03-Oct-2026,12:29:41,0.798,1,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-03T19:28:17.750000Z,03-Oct-2026,12:28:17,0.9476,2,bird
+Northern Flicker,Colaptes auratus,2026-10-03T19:27:42.750000Z,03-Oct-2026,12:27:42,0.9287,1,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-03T19:27:19Z,03-Oct-2026,12:27:19,0.7381,2,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T19:27:00.250000Z,03-Oct-2026,12:27:00,0.7591,2,bird
+Yellow-rumped Warbler,Setophaga coronata,2026-10-03T19:26:57.750000Z,03-Oct-2026,12:26:57,0.8914,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T19:26:29Z,03-Oct-2026,12:26:29,0.8441,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T19:26:15.250000Z,03-Oct-2026,12:26:15,0.8854,2,bird
+Northern Flicker,Colaptes auratus,2026-10-03T19:26:02.750000Z,03-Oct-2026,12:26:02,0.9208,2,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-03T19:25:50.250000Z,03-Oct-2026,12:25:50,0.8855,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T19:25:14Z,03-Oct-2026,12:25:14,0.9126,2,bird
+Northern Flicker,Colaptes auratus,2026-10-03T19:24:22.750000Z,03-Oct-2026,12:24:22,0.9424,3,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T19:23:36.500000Z,03-Oct-2026,12:23:36,0.7278,1,bird
+Yellow-rumped Warbler,Setophaga coronata,2026-10-03T19:22:42.750000Z,03-Oct-2026,12:22:42,0.5052,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T19:22:37.750000Z,03-Oct-2026,12:22:37,0.6759,1,bird
+Cedar Waxwing,Bombycilla cedrorum,2026-10-03T19:19:49Z,03-Oct-2026,12:19:49,0.972,2,bird
+Anna's Hummingbird,Calypte anna,2026-10-03T19:16:29Z,03-Oct-2026,12:16:29,0.6342,1,bird
+Orange-crowned Warbler,Leiothlypis celata,2026-10-03T19:16:21.500000Z,03-Oct-2026,12:16:21,0.7264,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T19:13:02.750000Z,03-Oct-2026,12:13:02,0.9595,3,bird
+Northern Flicker,Colaptes auratus,2026-10-03T19:11:56.500000Z,03-Oct-2026,12:11:56,0.5487,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T19:11:15.250000Z,03-Oct-2026,12:11:15,0.5949,2,bird
+Northern Flicker,Colaptes auratus,2026-10-03T19:11:14Z,03-Oct-2026,12:11:14,0.8042,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T19:11:04Z,03-Oct-2026,12:11:04,0.9063,2,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-03T19:08:47.750000Z,03-Oct-2026,12:08:47,0.873,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T19:07:42.750000Z,03-Oct-2026,12:07:42,0.9529,1,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-03T19:06:50.250000Z,03-Oct-2026,12:06:50,0.9407,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T19:06:47.750000Z,03-Oct-2026,12:06:47,0.8536,2,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-03T19:05:35.250000Z,03-Oct-2026,12:05:35,0.9804,2,bird
+Northern Flicker,Colaptes auratus,2026-10-03T19:04:46.500000Z,03-Oct-2026,12:04:46,0.983,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T19:03:21.500000Z,03-Oct-2026,12:03:21,0.9092,1,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-03T19:03:14Z,03-Oct-2026,12:03:14,0.6308,2,bird
+Bushtit,Psaltriparus minimus,2026-10-03T19:03:12.750000Z,03-Oct-2026,12:03:12,0.6807,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T19:03:11.500000Z,03-Oct-2026,12:03:11,0.7692,1,bird
+Cedar Waxwing,Bombycilla cedrorum,2026-10-03T19:02:54Z,03-Oct-2026,12:02:54,0.9216,1,bird
+Bushtit,Psaltriparus minimus,2026-10-03T19:02:44Z,03-Oct-2026,12:02:44,0.8935,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T19:02:41.500000Z,03-Oct-2026,12:02:41,0.6381,1,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-03T19:02:25.250000Z,03-Oct-2026,12:02:25,0.8497,1,bird
+Bushtit,Psaltriparus minimus,2026-10-03T19:02:20.250000Z,03-Oct-2026,12:02:20,0.9269,4,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-03T19:02:04Z,03-Oct-2026,12:02:04,0.8404,1,bird
+Bushtit,Psaltriparus minimus,2026-10-03T19:01:57.750000Z,03-Oct-2026,12:01:57,0.9415,3,bird
+Northern Flicker,Colaptes auratus,2026-10-03T19:01:32.750000Z,03-Oct-2026,12:01:32,0.8971,5,bird
+Bushtit,Psaltriparus minimus,2026-10-03T19:01:30.250000Z,03-Oct-2026,12:01:30,0.9215,3,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-03T19:01:06.500000Z,03-Oct-2026,12:01:06,0.7463,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T19:00:59Z,03-Oct-2026,12:00:59,0.8455,1,bird
+Bushtit,Psaltriparus minimus,2026-10-03T19:00:54Z,03-Oct-2026,12:00:54,0.9577,2,bird
+Bushtit,Psaltriparus minimus,2026-10-03T19:00:27.750000Z,03-Oct-2026,12:00:27,0.9485,2,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T18:59:36.500000Z,03-Oct-2026,11:59:36,0.8043,1,bird
+Cedar Waxwing,Bombycilla cedrorum,2026-10-03T18:59:04Z,03-Oct-2026,11:59:04,0.9236,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T18:58:45.250000Z,03-Oct-2026,11:58:45,0.7781,1,bird
+Bushtit,Psaltriparus minimus,2026-10-03T18:58:22.750000Z,03-Oct-2026,11:58:22,0.9516,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T18:56:35.250000Z,03-Oct-2026,11:56:35,0.9241,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T18:56:30.250000Z,03-Oct-2026,11:56:30,0.8943,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T18:55:59Z,03-Oct-2026,11:55:59,0.9841,3,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-03T18:55:41.500000Z,03-Oct-2026,11:55:41,0.5338,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T18:55:35.250000Z,03-Oct-2026,11:55:35,0.9348,3,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-03T18:55:30.250000Z,03-Oct-2026,11:55:30,0.8944,1,bird
+Orange-crowned Warbler,Leiothlypis celata,2026-10-03T18:55:22.750000Z,03-Oct-2026,11:55:22,0.9172,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T18:55:20.250000Z,03-Oct-2026,11:55:20,0.7217,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T18:54:41.500000Z,03-Oct-2026,11:54:41,0.9683,2,bird
+Northern Flicker,Colaptes auratus,2026-10-03T18:54:24Z,03-Oct-2026,11:54:24,0.9857,2,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T18:54:11.500000Z,03-Oct-2026,11:54:11,0.9114,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T18:53:17.750000Z,03-Oct-2026,11:53:17,0.8711,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T18:53:01.500000Z,03-Oct-2026,11:53:01,0.5181,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T18:52:15.250000Z,03-Oct-2026,11:52:15,0.7066,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T18:51:42.750000Z,03-Oct-2026,11:51:42,0.8946,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T18:50:44Z,03-Oct-2026,11:50:44,0.8005,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T18:49:16.500000Z,03-Oct-2026,11:49:16,0.7011,1,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-03T18:48:29Z,03-Oct-2026,11:48:29,0.8012,3,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T18:47:31.500000Z,03-Oct-2026,11:47:31,0.7234,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T18:47:29Z,03-Oct-2026,11:47:29,0.6631,1,bird
+Cedar Waxwing,Bombycilla cedrorum,2026-10-03T18:46:22.750000Z,03-Oct-2026,11:46:22,0.8898,2,bird
+Cedar Waxwing,Bombycilla cedrorum,2026-10-03T18:46:07.750000Z,03-Oct-2026,11:46:07,0.7891,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T18:45:19Z,03-Oct-2026,11:45:19,0.7217,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T18:44:56.500000Z,03-Oct-2026,11:44:56,0.9551,1,bird
+Steller's Jay,Cyanocitta stelleri,2026-10-03T18:41:14Z,03-Oct-2026,11:41:14,0.9137,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T18:41:11.500000Z,03-Oct-2026,11:41:11,0.8625,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T18:41:07.750000Z,03-Oct-2026,11:41:07,0.7607,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T18:40:15.250000Z,03-Oct-2026,11:40:15,0.8207,2,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T18:39:24Z,03-Oct-2026,11:39:24,0.7374,1,bird
+Steller's Jay,Cyanocitta stelleri,2026-10-03T18:39:20.250000Z,03-Oct-2026,11:39:20,0.9268,1,bird
+European Starling,Sturnus vulgaris,2026-10-03T18:37:44Z,03-Oct-2026,11:37:44,0.9428,2,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T18:36:51.500000Z,03-Oct-2026,11:36:51,0.7018,1,bird
+Cedar Waxwing,Bombycilla cedrorum,2026-10-03T18:35:14Z,03-Oct-2026,11:35:14,0.9757,1,bird
+Yellow-rumped Warbler,Setophaga coronata,2026-10-03T18:34:20.250000Z,03-Oct-2026,11:34:20,0.8506,2,bird
+European Starling,Sturnus vulgaris,2026-10-03T18:34:14Z,03-Oct-2026,11:34:14,0.9078,1,bird
+European Starling,Sturnus vulgaris,2026-10-03T18:34:05.250000Z,03-Oct-2026,11:34:05,0.9304,2,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T18:33:22.750000Z,03-Oct-2026,11:33:22,0.9049,2,bird
+Northern Flicker,Colaptes auratus,2026-10-03T18:33:07.750000Z,03-Oct-2026,11:33:07,0.9454,4,bird
+Northern Flicker,Colaptes auratus,2026-10-03T18:32:21.500000Z,03-Oct-2026,11:32:21,0.9469,3,bird
+Northern Flicker,Colaptes auratus,2026-10-03T18:31:52.750000Z,03-Oct-2026,11:31:52,0.9102,2,bird
+European Starling,Sturnus vulgaris,2026-10-03T18:31:31.500000Z,03-Oct-2026,11:31:31,0.9508,2,bird
+Northern Flicker,Colaptes auratus,2026-10-03T18:31:25.250000Z,03-Oct-2026,11:31:25,0.8863,1,bird
+European Starling,Sturnus vulgaris,2026-10-03T18:28:51.500000Z,03-Oct-2026,11:28:51,0.8646,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T18:26:51.500000Z,03-Oct-2026,11:26:51,0.9149,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T18:25:27.750000Z,03-Oct-2026,11:25:27,0.8319,1,bird
+European Starling,Sturnus vulgaris,2026-10-03T18:25:16.500000Z,03-Oct-2026,11:25:16,0.7427,1,bird
+European Starling,Sturnus vulgaris,2026-10-03T18:24:29Z,03-Oct-2026,11:24:29,0.9534,3,bird
+Anna's Hummingbird,Calypte anna,2026-10-03T18:23:20.250000Z,03-Oct-2026,11:23:20,0.9202,1,bird
+Steller's Jay,Cyanocitta stelleri,2026-10-03T18:20:56.500000Z,03-Oct-2026,11:20:56,0.9337,1,bird
+Steller's Jay,Cyanocitta stelleri,2026-10-03T18:20:36.500000Z,03-Oct-2026,11:20:36,0.9271,1,bird
+European Starling,Sturnus vulgaris,2026-10-03T18:20:25.250000Z,03-Oct-2026,11:20:25,0.9863,4,bird
+European Starling,Sturnus vulgaris,2026-10-03T18:19:36.500000Z,03-Oct-2026,11:19:36,0.925,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T18:18:02.750000Z,03-Oct-2026,11:18:02,0.8394,1,bird
+European Starling,Sturnus vulgaris,2026-10-03T18:15:07.750000Z,03-Oct-2026,11:15:07,0.8833,3,bird
+Golden-crowned Kinglet,Regulus satrapa,2026-10-03T18:14:29Z,03-Oct-2026,11:14:29,0.8277,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T18:13:05.250000Z,03-Oct-2026,11:13:05,0.9069,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T18:12:37.750000Z,03-Oct-2026,11:12:37,0.5144,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T18:11:41.500000Z,03-Oct-2026,11:11:41,0.6202,2,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-03T18:10:42.750000Z,03-Oct-2026,11:10:42,0.8693,1,bird
+Bushtit,Psaltriparus minimus,2026-10-03T18:09:52.750000Z,03-Oct-2026,11:09:52,0.6395,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T18:09:35.250000Z,03-Oct-2026,11:09:35,0.8974,1,bird
+Cedar Waxwing,Bombycilla cedrorum,2026-10-03T18:08:41.500000Z,03-Oct-2026,11:08:41,0.9191,1,bird
+Cedar Waxwing,Bombycilla cedrorum,2026-10-03T18:08:11.500000Z,03-Oct-2026,11:08:11,0.9623,2,bird
+Cedar Waxwing,Bombycilla cedrorum,2026-10-03T18:08:05.250000Z,03-Oct-2026,11:08:05,0.9599,3,bird
+Bushtit,Psaltriparus minimus,2026-10-03T18:05:57.750000Z,03-Oct-2026,11:05:57,0.9563,2,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T18:05:32.750000Z,03-Oct-2026,11:05:32,0.6677,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T18:04:15.250000Z,03-Oct-2026,11:04:15,0.8692,2,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T18:04:06.500000Z,03-Oct-2026,11:04:06,0.9291,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T18:03:37.750000Z,03-Oct-2026,11:03:37,0.9504,1,bird
+Steller's Jay,Cyanocitta stelleri,2026-10-03T18:03:15.250000Z,03-Oct-2026,11:03:15,0.9399,1,bird
+Bushtit,Psaltriparus minimus,2026-10-03T18:02:30.250000Z,03-Oct-2026,11:02:30,0.9199,2,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T18:02:15.250000Z,03-Oct-2026,11:02:15,0.8081,1,bird
+Bushtit,Psaltriparus minimus,2026-10-03T18:02:00.250000Z,03-Oct-2026,11:02:00,0.8818,2,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-03T18:01:41.500000Z,03-Oct-2026,11:01:41,0.8733,1,bird
+Bushtit,Psaltriparus minimus,2026-10-03T18:01:26.500000Z,03-Oct-2026,11:01:26,0.9136,4,bird
+Bushtit,Psaltriparus minimus,2026-10-03T18:00:52.750000Z,03-Oct-2026,11:00:52,0.9431,5,bird
+Bushtit,Psaltriparus minimus,2026-10-03T17:59:55.250000Z,03-Oct-2026,10:59:55,0.9467,3,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T17:59:47.750000Z,03-Oct-2026,10:59:47,0.7623,2,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T17:59:17.750000Z,03-Oct-2026,10:59:17,0.9114,2,bird
+Bushtit,Psaltriparus minimus,2026-10-03T17:59:15.250000Z,03-Oct-2026,10:59:15,0.9534,3,bird
+Bushtit,Psaltriparus minimus,2026-10-03T17:57:49Z,03-Oct-2026,10:57:49,0.9139,1,bird
+Bushtit,Psaltriparus minimus,2026-10-03T17:57:22.750000Z,03-Oct-2026,10:57:22,0.9222,2,bird
+Anna's Hummingbird,Calypte anna,2026-10-03T17:56:31.500000Z,03-Oct-2026,10:56:31,0.9362,1,bird
+Bushtit,Psaltriparus minimus,2026-10-03T17:56:27.750000Z,03-Oct-2026,10:56:27,0.9221,4,bird
+Bushtit,Psaltriparus minimus,2026-10-03T17:55:42.750000Z,03-Oct-2026,10:55:42,0.9265,3,bird
+Bushtit,Psaltriparus minimus,2026-10-03T17:55:17.750000Z,03-Oct-2026,10:55:17,0.971,1,bird
+Bewick's Wren,Thryomanes bewickii,2026-10-03T17:54:05.250000Z,03-Oct-2026,10:54:05,0.8584,1,bird
+Bushtit,Psaltriparus minimus,2026-10-03T17:53:12.750000Z,03-Oct-2026,10:53:12,0.9189,6,bird
+Bushtit,Psaltriparus minimus,2026-10-03T17:53:06.500000Z,03-Oct-2026,10:53:06,0.9442,4,bird
+Bushtit,Psaltriparus minimus,2026-10-03T17:52:31.500000Z,03-Oct-2026,10:52:31,0.9364,2,bird
+Bushtit,Psaltriparus minimus,2026-10-03T17:51:46.500000Z,03-Oct-2026,10:51:46,0.9319,2,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T17:51:30.250000Z,03-Oct-2026,10:51:30,0.9207,1,bird
+Bushtit,Psaltriparus minimus,2026-10-03T17:51:25.250000Z,03-Oct-2026,10:51:25,0.9455,2,bird
+Bushtit,Psaltriparus minimus,2026-10-03T17:50:59Z,03-Oct-2026,10:50:59,0.9361,2,bird
+Bushtit,Psaltriparus minimus,2026-10-03T17:50:34Z,03-Oct-2026,10:50:34,0.916,2,bird
+Bushtit,Psaltriparus minimus,2026-10-03T17:49:55.250000Z,03-Oct-2026,10:49:55,0.9679,3,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T17:49:52.750000Z,03-Oct-2026,10:49:52,0.5467,1,bird
+Bushtit,Psaltriparus minimus,2026-10-03T17:49:25.250000Z,03-Oct-2026,10:49:25,0.9321,2,bird
+Bushtit,Psaltriparus minimus,2026-10-03T17:48:55.250000Z,03-Oct-2026,10:48:55,0.9872,2,bird
+Bushtit,Psaltriparus minimus,2026-10-03T17:48:37.750000Z,03-Oct-2026,10:48:37,0.969,1,bird
+Bushtit,Psaltriparus minimus,2026-10-03T17:48:02.750000Z,03-Oct-2026,10:48:02,0.9501,1,bird
+Bushtit,Psaltriparus minimus,2026-10-03T17:47:26.500000Z,03-Oct-2026,10:47:26,0.9318,2,bird
+Bushtit,Psaltriparus minimus,2026-10-03T17:46:57.750000Z,03-Oct-2026,10:46:57,0.8408,3,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-03T17:46:05.250000Z,03-Oct-2026,10:46:05,0.9651,1,bird
+Steller's Jay,Cyanocitta stelleri,2026-10-03T17:44:54Z,03-Oct-2026,10:44:54,0.9745,3,bird
+Northern Flicker,Colaptes auratus,2026-10-03T17:43:32.750000Z,03-Oct-2026,10:43:32,0.8128,1,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-03T17:40:52.750000Z,03-Oct-2026,10:40:52,0.9574,1,bird
+American Robin,Turdus migratorius,2026-10-03T17:40:24Z,03-Oct-2026,10:40:24,0.7865,3,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-03T17:40:17.750000Z,03-Oct-2026,10:40:17,0.7988,1,bird
+American Robin,Turdus migratorius,2026-10-03T17:39:52.750000Z,03-Oct-2026,10:39:52,0.9531,3,bird
+Northern Flicker,Colaptes auratus,2026-10-03T17:37:31.500000Z,03-Oct-2026,10:37:31,0.9373,1,bird
+Steller's Jay,Cyanocitta stelleri,2026-10-03T17:37:15.250000Z,03-Oct-2026,10:37:15,0.8958,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T17:36:31.500000Z,03-Oct-2026,10:36:31,0.9377,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T17:36:07.750000Z,03-Oct-2026,10:36:07,0.9249,1,bird
+Golden-crowned Kinglet,Regulus satrapa,2026-10-03T17:28:12.750000Z,03-Oct-2026,10:28:12,0.9328,1,bird
+Chestnut-backed Chickadee,Poecile rufescens,2026-10-03T17:26:22.750000Z,03-Oct-2026,10:26:22,0.9279,1,bird
+Red Crossbill,Loxia curvirostra,2026-10-03T17:24:15.250000Z,03-Oct-2026,10:24:15,0.9421,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T17:23:27.750000Z,03-Oct-2026,10:23:27,0.9312,2,bird
+Northern Flicker,Colaptes auratus,2026-10-03T17:22:57.750000Z,03-Oct-2026,10:22:57,0.9251,2,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T17:22:46.500000Z,03-Oct-2026,10:22:46,0.8415,2,bird
+Northern Flicker,Colaptes auratus,2026-10-03T17:22:36.500000Z,03-Oct-2026,10:22:36,0.8046,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T17:22:16.500000Z,03-Oct-2026,10:22:16,0.8532,3,bird
+Chestnut-backed Chickadee,Poecile rufescens,2026-10-03T17:22:12.750000Z,03-Oct-2026,10:22:12,0.7018,2,bird
+Northern Flicker,Colaptes auratus,2026-10-03T17:21:37.750000Z,03-Oct-2026,10:21:37,0.8169,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T17:21:19Z,03-Oct-2026,10:21:19,0.7501,2,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T17:20:49Z,03-Oct-2026,10:20:49,0.7968,2,bird
+Northern Flicker,Colaptes auratus,2026-10-03T17:19:51.500000Z,03-Oct-2026,10:19:51,0.9223,2,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-03T17:19:44Z,03-Oct-2026,10:19:44,0.8551,1,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-03T17:19:30.250000Z,03-Oct-2026,10:19:30,0.7944,1,bird
+Chestnut-backed Chickadee,Poecile rufescens,2026-10-03T17:19:29Z,03-Oct-2026,10:19:29,0.6423,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T17:18:50.250000Z,03-Oct-2026,10:18:50,0.9428,4,bird
+Northern Flicker,Colaptes auratus,2026-10-03T17:18:35.250000Z,03-Oct-2026,10:18:35,0.7432,1,bird
+Golden-crowned Kinglet,Regulus satrapa,2026-10-03T17:18:17.750000Z,03-Oct-2026,10:18:17,0.848,3,bird
+Chestnut-backed Chickadee,Poecile rufescens,2026-10-03T17:17:55.250000Z,03-Oct-2026,10:17:55,0.7187,1,bird
+Golden-crowned Kinglet,Regulus satrapa,2026-10-03T17:17:52.750000Z,03-Oct-2026,10:17:52,0.9669,4,bird
+Golden-crowned Kinglet,Regulus satrapa,2026-10-03T17:17:35.250000Z,03-Oct-2026,10:17:35,0.8795,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T17:17:21.500000Z,03-Oct-2026,10:17:21,0.881,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T17:16:45.250000Z,03-Oct-2026,10:16:45,0.9639,5,bird
+Bushtit,Psaltriparus minimus,2026-10-03T17:16:42.750000Z,03-Oct-2026,10:16:42,0.9411,2,bird
+Northern Flicker,Colaptes auratus,2026-10-03T17:16:34Z,03-Oct-2026,10:16:34,0.6044,1,bird
+Bushtit,Psaltriparus minimus,2026-10-03T17:16:30.250000Z,03-Oct-2026,10:16:30,0.9844,3,bird
+Bushtit,Psaltriparus minimus,2026-10-03T17:15:32.750000Z,03-Oct-2026,10:15:32,0.9727,3,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-03T17:15:01.500000Z,03-Oct-2026,10:15:01,0.9318,1,bird
+Yellow-rumped Warbler,Setophaga coronata,2026-10-03T17:14:07.750000Z,03-Oct-2026,10:14:07,0.7698,1,bird
+House Finch,Haemorhous mexicanus,2026-10-03T17:10:29Z,03-Oct-2026,10:10:29,0.8683,1,bird
+Anna's Hummingbird,Calypte anna,2026-10-03T17:10:11.500000Z,03-Oct-2026,10:10:11,0.6884,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T17:10:05.250000Z,03-Oct-2026,10:10:05,0.8991,1,bird
+Golden-crowned Kinglet,Regulus satrapa,2026-10-03T17:08:30.250000Z,03-Oct-2026,10:08:30,0.9315,2,bird
+Golden-crowned Kinglet,Regulus satrapa,2026-10-03T17:07:01.500000Z,03-Oct-2026,10:07:01,0.9063,2,bird
+Northern Flicker,Colaptes auratus,2026-10-03T17:06:05.250000Z,03-Oct-2026,10:06:05,0.9446,2,bird
+House Finch,Haemorhous mexicanus,2026-10-03T17:05:42.750000Z,03-Oct-2026,10:05:42,0.8326,1,bird
+House Finch,Haemorhous mexicanus,2026-10-03T17:05:35.250000Z,03-Oct-2026,10:05:35,0.921,1,bird
+Golden-crowned Kinglet,Regulus satrapa,2026-10-03T17:03:32.750000Z,03-Oct-2026,10:03:32,0.6843,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T17:03:29Z,03-Oct-2026,10:03:29,0.9741,3,bird
+Anna's Hummingbird,Calypte anna,2026-10-03T17:01:25.250000Z,03-Oct-2026,10:01:25,0.9306,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T17:00:12.750000Z,03-Oct-2026,10:00:12,0.9641,1,bird
+American Goldfinch,Spinus tristis,2026-10-03T16:57:11.500000Z,03-Oct-2026,09:57:11,0.9522,2,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T16:56:01.500000Z,03-Oct-2026,09:56:01,0.6269,1,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-03T16:46:37.750000Z,03-Oct-2026,09:46:37,0.9252,1,bird
+Red-breasted Nuthatch,Sitta canadensis,2026-10-03T16:46:07.750000Z,03-Oct-2026,09:46:07,0.9723,1,bird
+Bushtit,Psaltriparus minimus,2026-10-03T16:45:12.750000Z,03-Oct-2026,09:45:12,0.9046,1,bird
+Chestnut-backed Chickadee,Poecile rufescens,2026-10-03T16:43:34Z,03-Oct-2026,09:43:34,0.909,4,bird
+Bushtit,Psaltriparus minimus,2026-10-03T16:43:15.250000Z,03-Oct-2026,09:43:15,0.8651,1,bird
+Bushtit,Psaltriparus minimus,2026-10-03T16:43:06.500000Z,03-Oct-2026,09:43:06,0.749,3,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-03T16:43:05.250000Z,03-Oct-2026,09:43:05,0.8351,1,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-03T16:42:31.500000Z,03-Oct-2026,09:42:31,0.9145,1,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-03T16:41:47.750000Z,03-Oct-2026,09:41:47,0.7756,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T16:41:25.250000Z,03-Oct-2026,09:41:25,0.6195,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T16:39:25.250000Z,03-Oct-2026,09:39:25,0.6977,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T16:38:59Z,03-Oct-2026,09:38:59,0.8444,2,bird
+Yellow-rumped Warbler,Setophaga coronata,2026-10-03T16:38:46.500000Z,03-Oct-2026,09:38:46,0.6682,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T16:37:27.750000Z,03-Oct-2026,09:37:27,0.9508,3,bird
+Cedar Waxwing,Bombycilla cedrorum,2026-10-03T16:37:11.500000Z,03-Oct-2026,09:37:11,0.7293,1,bird
+Cedar Waxwing,Bombycilla cedrorum,2026-10-03T16:37:04Z,03-Oct-2026,09:37:04,0.9373,2,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T16:36:49Z,03-Oct-2026,09:36:49,0.8788,1,bird
+Bushtit,Psaltriparus minimus,2026-10-03T16:36:42.750000Z,03-Oct-2026,09:36:42,0.7797,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T16:36:32.750000Z,03-Oct-2026,09:36:32,0.9836,3,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T16:36:00.250000Z,03-Oct-2026,09:36:00,0.8264,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T16:35:37.750000Z,03-Oct-2026,09:35:37,0.825,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T16:34:24Z,03-Oct-2026,09:34:24,0.9412,2,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T16:33:46.500000Z,03-Oct-2026,09:33:46,0.8738,2,bird
+Northern Flicker,Colaptes auratus,2026-10-03T16:31:32.750000Z,03-Oct-2026,09:31:32,0.9475,1,bird
+Anna's Hummingbird,Calypte anna,2026-10-03T16:24:34Z,03-Oct-2026,09:24:34,0.946,2,bird
+Yellow-rumped Warbler,Setophaga coronata,2026-10-03T16:20:21.500000Z,03-Oct-2026,09:20:21,0.9718,2,bird
+Yellow-rumped Warbler,Setophaga coronata,2026-10-03T16:20:04Z,03-Oct-2026,09:20:04,0.9705,1,bird
+Yellow-rumped Warbler,Setophaga coronata,2026-10-03T16:19:34Z,03-Oct-2026,09:19:34,0.6921,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T16:16:14Z,03-Oct-2026,09:16:14,0.9948,4,bird
+Northern Flicker,Colaptes auratus,2026-10-03T16:16:07.750000Z,03-Oct-2026,09:16:07,0.9696,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T16:15:47.750000Z,03-Oct-2026,09:15:47,0.7959,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T16:15:30.250000Z,03-Oct-2026,09:15:30,0.6725,1,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-03T16:14:01.500000Z,03-Oct-2026,09:14:01,0.9385,2,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-03T16:13:35.250000Z,03-Oct-2026,09:13:35,0.9895,2,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-03T16:12:56.500000Z,03-Oct-2026,09:12:56,0.8804,1,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-03T16:12:32.750000Z,03-Oct-2026,09:12:32,0.9898,2,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-03T16:12:00.250000Z,03-Oct-2026,09:12:00,0.9545,2,bird
+Yellow-rumped Warbler,Setophaga coronata,2026-10-03T16:11:45.250000Z,03-Oct-2026,09:11:45,0.8835,2,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T16:11:30.250000Z,03-Oct-2026,09:11:30,0.671,1,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-03T16:03:41.500000Z,03-Oct-2026,09:03:41,0.8998,1,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-03T16:03:07.750000Z,03-Oct-2026,09:03:07,0.9358,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T16:02:54Z,03-Oct-2026,09:02:54,0.5276,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T16:02:51.500000Z,03-Oct-2026,09:02:51,0.926,3,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T16:01:46.500000Z,03-Oct-2026,09:01:46,0.9323,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T16:01:21.500000Z,03-Oct-2026,09:01:21,0.8929,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T16:01:07.750000Z,03-Oct-2026,09:01:07,0.8863,1,bird
+House Finch,Haemorhous mexicanus,2026-10-03T16:01:05.250000Z,03-Oct-2026,09:01:05,0.8326,2,bird
+Yellow-rumped Warbler,Setophaga coronata,2026-10-03T16:00:42.750000Z,03-Oct-2026,09:00:42,0.7852,2,bird
+Anna's Hummingbird,Calypte anna,2026-10-03T16:00:36.500000Z,03-Oct-2026,09:00:36,0.9485,2,bird
+Yellow-rumped Warbler,Setophaga coronata,2026-10-03T15:59:57.750000Z,03-Oct-2026,08:59:57,0.9448,2,bird
+Red Crossbill,Loxia curvirostra,2026-10-03T15:59:37.750000Z,03-Oct-2026,08:59:37,0.6859,1,bird
+Steller's Jay,Cyanocitta stelleri,2026-10-03T15:54:55.250000Z,03-Oct-2026,08:54:55,0.9221,2,bird
+Yellow-rumped Warbler,Setophaga coronata,2026-10-03T15:52:16.500000Z,03-Oct-2026,08:52:16,0.5145,1,bird
+Orange-crowned Warbler,Leiothlypis celata,2026-10-03T15:50:12.750000Z,03-Oct-2026,08:50:12,0.5601,1,bird
+Pine Siskin,Spinus pinus,2026-10-03T15:49:46.500000Z,03-Oct-2026,08:49:46,0.9684,1,bird
+Pine Siskin,Spinus pinus,2026-10-03T15:49:36.500000Z,03-Oct-2026,08:49:36,0.9521,2,bird
+Northern Flicker,Colaptes auratus,2026-10-03T15:48:56.500000Z,03-Oct-2026,08:48:56,0.9308,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T15:47:36.500000Z,03-Oct-2026,08:47:36,0.9779,2,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T15:46:15.250000Z,03-Oct-2026,08:46:15,0.8813,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T15:45:46.500000Z,03-Oct-2026,08:45:46,0.7427,2,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T15:45:30.250000Z,03-Oct-2026,08:45:30,0.6639,3,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T15:43:30.250000Z,03-Oct-2026,08:43:30,0.7003,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T15:42:37.750000Z,03-Oct-2026,08:42:37,0.9343,1,bird
+House Finch,Haemorhous mexicanus,2026-10-03T15:42:00.250000Z,03-Oct-2026,08:42:00,0.8542,2,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T15:39:06.500000Z,03-Oct-2026,08:39:06,0.915,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T15:37:49Z,03-Oct-2026,08:37:49,0.7824,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T15:36:55.250000Z,03-Oct-2026,08:36:55,0.8344,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T15:36:27.750000Z,03-Oct-2026,08:36:27,0.8163,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T15:36:04Z,03-Oct-2026,08:36:04,0.8594,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T15:35:11.500000Z,03-Oct-2026,08:35:11,0.758,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T15:35:07.750000Z,03-Oct-2026,08:35:07,0.8182,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T15:34:26.500000Z,03-Oct-2026,08:34:26,0.6349,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T15:32:51.500000Z,03-Oct-2026,08:32:51,0.6644,1,bird
+American Robin,Turdus migratorius,2026-10-03T15:32:45.250000Z,03-Oct-2026,08:32:45,0.9566,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T15:32:01.500000Z,03-Oct-2026,08:32:01,0.8419,1,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-03T15:30:36.500000Z,03-Oct-2026,08:30:36,0.8553,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T15:29:44Z,03-Oct-2026,08:29:44,0.8055,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T15:29:04Z,03-Oct-2026,08:29:04,0.6892,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T15:28:21.500000Z,03-Oct-2026,08:28:21,0.8224,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T15:27:57.750000Z,03-Oct-2026,08:27:57,0.7533,1,bird
+Bewick's Wren,Thryomanes bewickii,2026-10-03T15:24:14Z,03-Oct-2026,08:24:14,0.8221,3,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-03T15:17:20.250000Z,03-Oct-2026,08:17:20,0.7058,1,bird
+Red-breasted Nuthatch,Sitta canadensis,2026-10-03T15:16:19Z,03-Oct-2026,08:16:19,0.9491,3,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T15:15:50.250000Z,03-Oct-2026,08:15:50,0.8543,1,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-03T15:15:07.750000Z,03-Oct-2026,08:15:07,0.6363,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T15:14:16.500000Z,03-Oct-2026,08:14:16,0.8954,1,bird
+Ring-necked Pheasant,Phasianus colchicus,2026-10-03T15:13:32.750000Z,03-Oct-2026,08:13:32,0.7161,1,bird
+Ring-necked Pheasant,Phasianus colchicus,2026-10-03T15:12:37.750000Z,03-Oct-2026,08:12:37,0.9165,1,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-03T15:10:25.250000Z,03-Oct-2026,08:10:25,0.7657,1,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-03T15:09:59Z,03-Oct-2026,08:09:59,0.8539,2,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-03T15:09:16.500000Z,03-Oct-2026,08:09:16,0.9485,3,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-03T15:09:04Z,03-Oct-2026,08:09:04,0.946,3,bird
+Cedar Waxwing,Bombycilla cedrorum,2026-10-03T15:07:32.750000Z,03-Oct-2026,08:07:32,0.8527,1,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-03T15:06:20.250000Z,03-Oct-2026,08:06:20,0.9613,1,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-03T15:05:51.500000Z,03-Oct-2026,08:05:51,0.6701,1,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-03T15:05:21.500000Z,03-Oct-2026,08:05:21,0.7938,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T15:02:52.750000Z,03-Oct-2026,08:02:52,0.9406,1,bird
+Hermit Thrush,Catharus guttatus,2026-10-03T15:02:41.500000Z,03-Oct-2026,08:02:41,0.9009,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T15:01:57.750000Z,03-Oct-2026,08:01:57,0.8325,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T15:01:07.750000Z,03-Oct-2026,08:01:07,0.8711,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T15:00:34Z,03-Oct-2026,08:00:34,0.8943,1,bird
+Cedar Waxwing,Bombycilla cedrorum,2026-10-03T15:00:00.250000Z,03-Oct-2026,08:00:00,0.5323,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T14:59:42.750000Z,03-Oct-2026,07:59:42,0.9044,2,bird
+Northern Flicker,Colaptes auratus,2026-10-03T14:59:31.500000Z,03-Oct-2026,07:59:31,0.7447,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T14:53:41.500000Z,03-Oct-2026,07:53:41,0.9099,2,bird
+Northern Flicker,Colaptes auratus,2026-10-03T14:53:36.500000Z,03-Oct-2026,07:53:36,0.9313,2,bird
+Anna's Hummingbird,Calypte anna,2026-10-03T14:53:01.500000Z,03-Oct-2026,07:53:01,0.9217,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T14:49:45.250000Z,03-Oct-2026,07:49:45,0.9219,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T14:47:59Z,03-Oct-2026,07:47:59,0.9261,3,bird
+Northern Flicker,Colaptes auratus,2026-10-03T14:47:17.750000Z,03-Oct-2026,07:47:17,0.9173,3,bird
+Northern Flicker,Colaptes auratus,2026-10-03T14:46:16.500000Z,03-Oct-2026,07:46:16,0.9585,2,bird
+Northern Flicker,Colaptes auratus,2026-10-03T14:45:52.750000Z,03-Oct-2026,07:45:52,0.928,6,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-03T14:45:15.250000Z,03-Oct-2026,07:45:15,0.7769,1,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-03T14:45:06.500000Z,03-Oct-2026,07:45:06,0.7816,1,bird
+Yellow-rumped Warbler,Setophaga coronata,2026-10-03T14:44:19Z,03-Oct-2026,07:44:19,0.9399,2,bird
+Yellow-rumped Warbler,Setophaga coronata,2026-10-03T14:43:52.750000Z,03-Oct-2026,07:43:52,0.8875,4,bird
+Northern Flicker,Colaptes auratus,2026-10-03T14:43:45.250000Z,03-Oct-2026,07:43:45,0.9626,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T14:42:22.750000Z,03-Oct-2026,07:42:22,0.9521,1,bird
+Yellow-rumped Warbler,Setophaga coronata,2026-10-03T14:40:57.750000Z,03-Oct-2026,07:40:57,0.9372,2,bird
+Yellow-rumped Warbler,Setophaga coronata,2026-10-03T14:40:27.750000Z,03-Oct-2026,07:40:27,0.9474,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T14:39:49Z,03-Oct-2026,07:39:49,0.9603,2,bird
+Yellow-rumped Warbler,Setophaga coronata,2026-10-03T14:39:06.500000Z,03-Oct-2026,07:39:06,0.6209,2,bird
+Yellow-rumped Warbler,Setophaga coronata,2026-10-03T14:37:55.250000Z,03-Oct-2026,07:37:55,0.8613,1,bird
+Downy Woodpecker,Dryobates pubescens,2026-10-03T14:37:35.250000Z,03-Oct-2026,07:37:35,0.9525,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T14:36:34Z,03-Oct-2026,07:36:34,0.9535,1,bird
+Yellow-rumped Warbler,Setophaga coronata,2026-10-03T14:36:25.250000Z,03-Oct-2026,07:36:25,0.949,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T14:36:22.750000Z,03-Oct-2026,07:36:22,0.6487,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T14:35:25.250000Z,03-Oct-2026,07:35:25,0.8115,3,bird
+Bewick's Wren,Thryomanes bewickii,2026-10-03T14:34:57.750000Z,03-Oct-2026,07:34:57,0.9616,2,bird
+Bewick's Wren,Thryomanes bewickii,2026-10-03T14:34:35.250000Z,03-Oct-2026,07:34:35,0.9488,1,bird
+Yellow-rumped Warbler,Setophaga coronata,2026-10-03T14:33:29Z,03-Oct-2026,07:33:29,0.9663,2,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T14:33:15.250000Z,03-Oct-2026,07:33:15,0.5814,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T14:32:49Z,03-Oct-2026,07:32:49,0.7298,1,bird
+Golden-crowned Kinglet,Regulus satrapa,2026-10-03T14:32:12.750000Z,03-Oct-2026,07:32:12,0.692,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T14:31:50.250000Z,03-Oct-2026,07:31:50,0.9148,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T14:31:46.500000Z,03-Oct-2026,07:31:46,0.7813,1,bird
+Golden-crowned Kinglet,Regulus satrapa,2026-10-03T14:31:31.500000Z,03-Oct-2026,07:31:31,0.7309,1,bird
+Golden-crowned Kinglet,Regulus satrapa,2026-10-03T14:31:01.500000Z,03-Oct-2026,07:31:01,0.8311,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T14:30:57.750000Z,03-Oct-2026,07:30:57,0.9783,4,bird
+Northern Flicker,Colaptes auratus,2026-10-03T14:30:29Z,03-Oct-2026,07:30:29,0.9841,3,bird
+Northern Flicker,Colaptes auratus,2026-10-03T14:29:36.500000Z,03-Oct-2026,07:29:36,0.9197,2,bird
+Golden-crowned Kinglet,Regulus satrapa,2026-10-03T14:29:19Z,03-Oct-2026,07:29:19,0.8908,4,bird
+Golden-crowned Kinglet,Regulus satrapa,2026-10-03T14:29:06.500000Z,03-Oct-2026,07:29:06,0.8832,2,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T14:28:55.250000Z,03-Oct-2026,07:28:55,0.8898,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T14:28:50.250000Z,03-Oct-2026,07:28:50,0.9706,4,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T14:28:45.250000Z,03-Oct-2026,07:28:45,0.7886,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T14:28:36.500000Z,03-Oct-2026,07:28:36,0.9013,1,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T14:28:14Z,03-Oct-2026,07:28:14,0.9362,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T14:28:11.500000Z,03-Oct-2026,07:28:11,0.98,3,bird
+Varied Thrush,Ixoreus naevius,2026-10-03T14:28:04Z,03-Oct-2026,07:28:04,0.5086,1,bird
+Northern Flicker,Colaptes auratus,2026-10-03T14:28:02.750000Z,03-Oct-2026,07:28:02,0.99,2,bird
+Golden-crowned Kinglet,Regulus satrapa,2026-10-03T14:27:41.500000Z,03-Oct-2026,07:27:41,0.8447,1,bird
+Yellow-rumped Warbler,Setophaga coronata,2026-10-03T14:27:22.750000Z,03-Oct-2026,07:27:22,0.6636,1,bird
+Golden-crowned Kinglet,Regulus satrapa,2026-10-03T14:27:04Z,03-Oct-2026,07:27:04,0.9533,3,bird
+Northern Flicker,Colaptes auratus,2026-10-03T14:26:41.500000Z,03-Oct-2026,07:26:41,0.7251,3,bird
+Golden-crowned Kinglet,Regulus satrapa,2026-10-03T14:26:34Z,03-Oct-2026,07:26:34,0.9814,3,bird
+Golden-crowned Kinglet,Regulus satrapa,2026-10-03T14:25:47.750000Z,03-Oct-2026,07:25:47,0.9175,3,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T14:25:15.250000Z,03-Oct-2026,07:25:15,0.8826,2,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T14:24:59Z,03-Oct-2026,07:24:59,0.9414,3,bird
+Black-capped Chickadee,Poecile atricapillus,2026-10-03T14:24:35.250000Z,03-Oct-2026,07:24:35,0.9505,3,bird
+Anna's Hummingbird,Calypte anna,2026-10-03T14:23:37.750000Z,03-Oct-2026,07:23:37,0.8076,1,bird
+Yellow-rumped Warbler,Setophaga coronata,2026-10-03T14:21:16.500000Z,03-Oct-2026,07:21:16,0.9462,3,bird
+Golden-crowned Kinglet,Regulus satrapa,2026-10-03T14:20:54Z,03-Oct-2026,07:20:54,0.718,1,bird
+Yellow-rumped Warbler,Setophaga coronata,2026-10-03T14:20:41.500000Z,03-Oct-2026,07:20:41,0.9382,3,bird
+Yellow-rumped Warbler,Setophaga coronata,2026-10-03T14:20:06.500000Z,03-Oct-2026,07:20:06,0.9216,1,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T14:19:59Z,03-Oct-2026,07:19:59,0.5428,1,bird
+Golden-crowned Kinglet,Regulus satrapa,2026-10-03T14:19:56.500000Z,03-Oct-2026,07:19:56,0.9511,2,bird
+Golden-crowned Kinglet,Regulus satrapa,2026-10-03T14:19:36.500000Z,03-Oct-2026,07:19:36,0.926,2,bird
+American Crow,Corvus brachyrhynchos,2026-10-03T14:19:11.500000Z,03-Oct-2026,07:19:11,0.8863,2,bird
+Steller's Jay,Cyanocitta stelleri,2026-10-03T14:14:55.250000Z,03-Oct-2026,07:14:55,0.9555,3,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-03T14:12:36.500000Z,03-Oct-2026,07:12:36,0.9595,6,bird
+Evening Grosbeak,Coccothraustes vespertinus,2026-10-03T14:10:42.750000Z,03-Oct-2026,07:10:42,0.8778,1,bird
+Steller's Jay,Cyanocitta stelleri,2026-10-03T14:09:19Z,03-Oct-2026,07:09:19,0.9,1,bird
+Steller's Jay,Cyanocitta stelleri,2026-10-03T14:05:32.750000Z,03-Oct-2026,07:05:32,0.9305,1,bird
+Steller's Jay,Cyanocitta stelleri,2026-10-03T14:04:59Z,03-Oct-2026,07:04:59,0.9362,1,bird
+Steller's Jay,Cyanocitta stelleri,2026-10-03T14:04:04Z,03-Oct-2026,07:04:04,0.9147,2,bird
+Steller's Jay,Cyanocitta stelleri,2026-10-03T14:03:07.750000Z,03-Oct-2026,07:03:07,0.9188,1,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-03T14:02:49Z,03-Oct-2026,07:02:49,0.8967,1,bird
+Dark-eyed Junco,Junco hyemalis,2026-10-03T14:02:25.250000Z,03-Oct-2026,07:02:25,0.8967,2,bird
